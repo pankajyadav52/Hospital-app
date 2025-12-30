@@ -1,0 +1,62 @@
+ 
+ /* navbar section */
+  .navbar{
+    background-color: rgb(166, 210, 165);
+  }
+  .nav-link:hover {
+  color: #5058ac !important;
+  border-bottom: 2px solid rgb(104, 104, 173);
+  transition: all 0.3s ease;
+}
+
+ /* hero section */
+.carousel-inner .carousel-item img{
+  height: 85vh;
+}
+
+  /* about section */
+.about img{
+  height: 52vh;
+  width: 105%;
+  /* width: 82vh; */
+}
+
+  /* services section */
+ .services .card-body{
+   border: 2px solid rgb(130, 125, 125);
+   border-radius: 10px;
+    
+  }
+ 
+  /* OurTeam section */
+  .OurTeam{
+    border: 2px solid rgb(130, 125, 125);
+    border-radius: 10px;
+  }
+  #ourTeam .OurTeam{
+    background-image: url(./src/assets/bgTeam11.jpeg);
+     background-size: cover;
+    
+  }
+
+   
+  /* contect section */
+  .contect img{
+    height: 57vh;
+    width: 80%;
+    border-radius: 50%;   
+  }
+  
+
+  /*google fonts dancing style for h1 */
+  h1{
+    font-family: "Dancing Script";
+     
+  }
+
+  
+  
+
+
+ 
+ 
